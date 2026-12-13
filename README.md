@@ -1,9 +1,9 @@
 # Ziron's "Any Tank Any Campaign" - REWRITTEN! 
 
-This mod serves to allow the user to fully customise their campaigns with precise detail rather than ATAC's crude and ineffective method of trying to actually
-replace a vehicle that spawns in an a mission. 
+This mod was created to revive a now-dead-and-abandoned mod that allowed the user to fully customise their campaigns with any vehicle they wanted, however ATAC's crude and ineffective method of trying to actually
+replace a vehicle that spawns in an a mission has been omitted and replaced with a brand-new, fully adaptive system that works around the games vanilla systems.
 
-"ZATACR" for short, this mod utilises the games' actual TheaterMetaData component to tweak campaign spawns *dynamically*, the correct way the GHPC devs intended for vehicles
+'Zirons Any Tank Any Campaign Rewrite', "ZATACR" for short, utilises the games' actual TheaterMetaData component to tweak campaign spawns *dynamically*, the correct way the GHPC devs intended for vehicles
 to be added to the games' campaign system.
 A short explanation of the stats you can change and how they work: 
 
